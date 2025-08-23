@@ -4,8 +4,7 @@
 	"version": "0.1.1",
 	"minAppVersion": "0.15.0",
 	"description": "Create permanent archival links with Perma.cc",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"author": "Ansel Halliburton",
+	"authorUrl": "https://www.anseljh.com/",
 	"isDesktopOnly": false
 }
