@@ -1,7 +1,7 @@
 {
 	"id": "obsidian-permacc",
 	"name": "Archive with Perma.cc",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"minAppVersion": "0.15.0",
 	"description": "Create permanent archival links with Perma.cc",
 	"author": "Obsidian",
